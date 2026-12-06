@@ -2,7 +2,7 @@
 # Maintainer: Lukas Grossar <lukas.grossar@gmail.com
 _npmname=cz-conventional-changelog
 pkgname=nodejs-cz-conventional-changelog
-pkgver=6.0.0
+pkgver=6.1.0
 pkgrel=1
 pkgdesc="Commitizen plugin for conventional changelogs commit messages"
 arch=(any)
@@ -12,7 +12,7 @@ depends=('nodejs>=10' 'nodejs-commitizen')
 makedepends=('npm' 'jq')
 source=(http://registry.npmjs.org/$_npmname/-/$_npmname-$pkgver.tgz)
 noextract=($_npmname-$pkgver.tgz)
-sha512sums=('53e8587e32905833b554118b25e6e899c5922a1994aa9fb73f8d2e623eae9cbae9f4c65535a24a4f63e3bfb5bc79cfa5e649ba56ad8ee6cd071fae03c23b7af5')
+sha512sums=('9895c5289bb1e940e1e9fadbd6784152ad9c1bb548f4ed48016df19db9290acbd35f12b33dba3765dc6e62aac1c8fabf4e7edcede0b6c985240ed6dfcad13587')
 
 package() {
     npm install -g --prefix "$pkgdir/usr" "$srcdir/$_npmname-$pkgver.tgz"
