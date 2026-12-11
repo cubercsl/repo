@@ -1,7 +1,7 @@
 # Maintainer: Lukas Grossar <lukas.grossar@gmail.com>
 _npmname=commitizen
 pkgname=nodejs-commitizen
-pkgver=6.0.2
+pkgver=6.1.0
 pkgrel=1
 pkgdesc="Git plugin to help you write consistent commit messages"
 arch=(any)
@@ -11,7 +11,7 @@ depends=('nodejs>=10')
 makedepends=('npm' 'jq')
 source=(http://registry.npmjs.org/$_npmname/-/$_npmname-$pkgver.tgz)
 noextract=($_npmname-$pkgver.tgz)
-sha512sums=('5f0e32a6a057b0dbad1db8e8937e18a0d0378583010b5e0ee86d174a96b9c4e27b8f8babdb6d263cfba0deabfbcbf46a99af15d48c5ad1a105405bf393fe480d')
+sha512sums=('405c3986801e9b3b2943fc88e61bbea12bcc68c614fc271537674c3315ff4513c33499a74a79ecbeece6b47b433fc98b1c6430368618acd8c67777ef5a8af4a2')
 
 package() {
     npm install -g --prefix "$pkgdir/usr" "$srcdir/$_npmname-$pkgver.tgz"
